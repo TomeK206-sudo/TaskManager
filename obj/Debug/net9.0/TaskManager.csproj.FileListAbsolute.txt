@@ -1,0 +1,14 @@
+D:\VS_Code_Proj\TaskManager\bin\Debug\net9.0\TaskManager.exe
+D:\VS_Code_Proj\TaskManager\bin\Debug\net9.0\TaskManager.deps.json
+D:\VS_Code_Proj\TaskManager\bin\Debug\net9.0\TaskManager.runtimeconfig.json
+D:\VS_Code_Proj\TaskManager\bin\Debug\net9.0\TaskManager.dll
+D:\VS_Code_Proj\TaskManager\bin\Debug\net9.0\TaskManager.pdb
+D:\VS_Code_Proj\TaskManager\obj\Debug\net9.0\TaskManager.GeneratedMSBuildEditorConfig.editorconfig
+D:\VS_Code_Proj\TaskManager\obj\Debug\net9.0\TaskManager.AssemblyInfoInputs.cache
+D:\VS_Code_Proj\TaskManager\obj\Debug\net9.0\TaskManager.AssemblyInfo.cs
+D:\VS_Code_Proj\TaskManager\obj\Debug\net9.0\TaskManager.csproj.CoreCompileInputs.cache
+D:\VS_Code_Proj\TaskManager\obj\Debug\net9.0\TaskManager.dll
+D:\VS_Code_Proj\TaskManager\obj\Debug\net9.0\refint\TaskManager.dll
+D:\VS_Code_Proj\TaskManager\obj\Debug\net9.0\TaskManager.pdb
+D:\VS_Code_Proj\TaskManager\obj\Debug\net9.0\TaskManager.genruntimeconfig.cache
+D:\VS_Code_Proj\TaskManager\obj\Debug\net9.0\ref\TaskManager.dll
